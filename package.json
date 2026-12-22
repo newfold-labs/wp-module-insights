@@ -19,7 +19,7 @@
     "@newfold/wp-module-runtime": "^1.2.3",
     "@wordpress/api-fetch": "^8.3.0",
     "@wordpress/element": "^10.1.0",
-    "@wordpress/i18n": "^7.3.0",
+    "@wordpress/i18n": "^7.4.1",
     "chart.js": "^4.6.3",
     "react-chartjs-2": "^6.0.1",
     "react-markdown": "^10.1.0",
